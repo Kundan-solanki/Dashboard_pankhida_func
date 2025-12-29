@@ -1,0 +1,145 @@
+
+
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", sans-serif;
+  background-color: #f4f6fb;
+}
+
+.container {
+  padding: 15px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: -40px;
+}
+
+.logo {
+  font-size: 24px;
+  color: #2d2d2d;
+}
+
+.highlight {
+  color: #4c6ef5;
+}
+
+.entry-card {
+  background: white;
+  padding: 15px 25px;
+  border-radius: 10px;
+  box-shadow: 0px 3px 10px rgba(0, 0, 0, 0.05);
+  text-align: center;
+}
+
+.entry-card p {
+  margin: 0;
+  font-size: 14px;
+  color: #777;
+}
+
+.entry-card h2 {
+  margin: 5px 0 0;
+  color: #4c6ef5;
+  font-size: 28px;
+}
+
+.charts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+
+          height: 390px;
+}
+
+.card {
+  background: white;
+  padding: 10px;
+ 
+  width: 710px;
+  height: 340px;
+  border-radius: 12px;
+  box-shadow: 0px 3px 12px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.legend {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-around;
+  font-size: 14px;
+  color: #555;
+}
+
+.dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin-right: 8px;
+  border-radius: 50%;
+  vertical-align: middle;
+}
+
+.dot.red {
+  background-color: #ff6384;
+}
+
+.dot.blue {
+  background-color: #4c6ef5;
+  border-radius:  50% ;
+}
+
+.dot.big {
+  width: 14px;
+  height: 14px;
+}
+
+.live-banner {
+  text-align: center;
+  font-size: 18px;
+ margin-top: 50px;
+ margin-bottom: 20px;
+  color: blue;
+  font-weight: bold;
+}
+
+.footers {
+  background: #dbe7ff;
+  
+  border-radius: 10px;
+  text-align: center;
+  font-size: 14px;
+  color: #000;
+}
+
+.social-linksi {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 10px;
+}
+
+.social-linksi a {
+  color: #333;
+  text-decoration: none;
+  font-weight: 500;
+}
+.total-count {
+  position: absolute;
+  z-index: 10033;
+  background: #fff;
+  margin-top: -6px;
+  right: 20px;        /* ensures it goes to the right */
+  padding: 6px 12px;  /* optional spacing */
+  border-radius: 6px; /* optional rounded look */
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1); /* subtle shadow */
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  font-weight: bold;
+}

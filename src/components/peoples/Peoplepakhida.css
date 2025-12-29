@@ -1,0 +1,312 @@
+
+
+
+/* Splash Screen */
+.splash-screen {
+  min-height: 98vh;
+  width: 100%;
+  background: black;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.splash-content {
+  text-align: center;
+}
+
+.splash-img {
+  height: 160px;
+  margin: 0 auto 20px;
+  object-fit: contain;
+}
+.splash-img-logo {
+  height: 60px;
+  margin: 0 auto 20px;
+  object-fit: contain;
+}
+
+.splash-content h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.splash-content p {
+  font-size: 1.2rem;
+}
+/* Wrapper for Live + Stats */
+.main-grid {
+  display: flex;
+  gap: 20px;
+ 
+ 
+}
+
+/* Live Feed takes more space */
+.live-feed-card {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+}
+
+/* .live-feed video {
+  width: 100%;
+  height: 50%;
+  border-radius: 10px;
+  object-fit: cover;
+} */
+
+/* Stats take less space (right side) */
+.stats-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  /* display: block; */
+}
+
+/* Card Styles */
+.card {
+  background: #fff;
+  border-radius: 12px;
+ 
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  margin-top: 55px;
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  margin-top: -26px;
+ 
+}
+
+/* Stat Items */
+.stat-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.stat-item p {
+  margin: 0;
+  font-size: 14px;
+  color: #555;
+}
+
+.stat-item h3 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* Double Stats (Male / Female) */
+.stat-double {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+/* Icon Colors */
+.icon.green {
+  color: #28a745;
+}
+.icon.purple {
+  color: #6f42c1;
+}
+.icon.blue {
+  color: #007bff;
+}
+.icon.pink {
+  color: #e83e8c;
+}
+
+ /* 📱 Responsive (Mobile View) */
+@media (max-width: 768px) {
+  .main-grid {
+    flex-direction: column;
+  }
+  .live-feed video {
+    height: 220px;
+  }
+}
+
+/* //  thyis is a next cover later  */
+.camsec-container {
+  width: 100%;
+  height: 100vh; /* ✅ ye sahi hai */
+ 
+  position: relative;
+  overflow: hidden;
+  font-family: sans-serif;
+
+}
+
+/* Header */
+.camsec-header {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  z-index: 30;
+  pointer-events: none;
+}
+.header-inner {
+ 
+  margin: 0 auto;
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  height: 70px;
+}
+.header-logo {
+  height: 50px;
+  width: auto;
+  pointer-events: auto;
+}
+.header-text-small {
+  color: white;
+  font-size: 18px;
+  font-weight: 500;
+  pointer-events: auto;
+}
+.header-text-large {
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+  margin-left: 8px;
+  pointer-events: auto;
+}
+.header-right {
+  text-align: right;
+  color: white;
+  pointer-events: auto;
+}
+.entries-label {
+  font-size: 14px;
+  opacity: 0.9;
+}
+.entries-count {
+  font-size: 28px;
+  font-weight: 800;
+}
+
+/* Video */
+/* .video-wrapper {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.video-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+} */
+
+.video-wrapper {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.video-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+.video-element {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(75%);
+}
+.canvas-overlay {
+  position: absolute;
+  left: 0;
+  top: 0;
+  
+  pointer-events: none;
+  height:100%;
+  width: 100%;
+  
+}
+
+/* Floating count */
+.floating-count {
+  position: absolute;
+  right: 32px;
+  top: 96px;
+  z-index: 40;
+  text-align: right;
+  color: white;
+}
+.entries-big {
+  font-size: 48px;
+  font-weight: 900;
+}
+
+
+footer {
+  position: fixed;
+  bottom: 2px;
+  left: 0;
+  width: 98.6%;
+  background-color: rgba(0,0,0,0.8);
+  
+  justify-content: center;
+ 
+  z-index: 1000;
+  margin-left: 10px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+
+}
+
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 48px;
+  color: white;
+  padding: 16px 32px;
+  border-radius: 16px;
+  align-items: center;
+  justify-content: center;
+}
+
+.footer-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.footer-icon {
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 12px;
+  border-radius: 50%;
+  font-size: 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.footer-label {
+  font-size: 0.875rem;
+  opacity: 0.8;
+}
+
+.footer-value {
+  font-weight: 600;
+}
+
+
